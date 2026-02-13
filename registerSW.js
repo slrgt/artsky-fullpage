@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/artsky-fullpage/sw.js', { scope: '/artsky-fullpage/' })})}
